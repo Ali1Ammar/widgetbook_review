@@ -1,0 +1,27 @@
+name: widgetbook_review
+description: Widgetbook 4 review extensions with side-by-side Light/Dark Scroll Mode, right-click (x, y) pin notes with widget-tree inspection, and Markdown/JSON export.
+version: 0.1.0-dev.1
+repository: https://github.com/Ali1Ammar/widgetbook_review
+issue_tracker: https://github.com/Ali1Ammar/widgetbook_review/issues
+topics:
+  - widgetbook
+  - ui-review
+  - flutter
+  - design-review
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.5
+  widgetbook: ^4.0.0-beta.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
